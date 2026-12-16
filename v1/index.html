@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT-Sheshim: IT-проекты под ключ и Citrix</title>
+<meta name="claude:search" content="Лендинг IT-интегратора на русском языке: IT-проекты под ключ, от сетей, ЦОД и облаков до информационной безопасности, поддержки и отдельного направления Citrix (VDI, удалённый доступ, NetScaler). Страница в стиле схемы метро: линии подключений сходятся в шлюзе и расходятся к рабочим местам, приложениям и ЦОД. Есть услуги, решения, кейсы, этапы работы, форма заявки и контакты.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a B2B landing page, confident and precise
+   IDEA a metro map of the client's infrastructure: user lines converge at the gateway, fan out to desktops and apps
+   PICTURE large route diagram under the headline, with a token travelling through the hub
+   COLOUR white and #F2F4F7, graphite text, navy #0F2747 in four steps for lines, teal #1BA3A3 only on request buttons
+   TYPE Figtree 800 + Figtree
+   LAYOUT headline across the top, map full width beneath; phone: headline, vertical map, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1424);--ink:light-dark(#2B2F36,#e6eaf0);--navy:light-dark(#0F2747,#c9d6ea);--mute:light-dark(#5b616b,#9eabbe);--soft:light-dark(#F2F4F7,#111d31);--rule:light-dark(#dde2e9,#24324a);--red:light-dark(#0F2747,#c9d6ea);--blue:light-dark(#3C5A80,#8ea6c9);--amber:light-dark(#7189A8,#5f7aa0);--green:light-dark(#A9B7CA,#3d5478);--teal:#1BA3A3;--teal2:#158a8a;--panel:#0F2747}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{color:var(--navy);font-weight:800;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.2vw,58px)}
+h2{font-size:clamp(30px,3.6vw,44px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:700 16px/1 Figtree,sans-serif;text-decoration:none;border:2px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer}
+.btn:hover{background:var(--teal2);border-color:var(--teal2)}
+.btn.ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn.ghost:hover{background:var(--soft)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.logo{color:var(--navy);display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;text-decoration:none;letter-spacing:-.01em}
+.links{display:flex;gap:4px 16px;flex-wrap:wrap;margin-left:auto;font-weight:500}
+.links a{text-decoration:none;padding:8px 0}
+.links a:hover{color:var(--navy);text-decoration:underline}
+nav .btn{min-height:44px;padding:0 18px}
+@media(max-width:1180px){.links{order:3;width:100%;margin:0;flex-wrap:nowrap;overflow-x:auto;gap:18px;font-size:15px}.links a{flex:none}nav .btn{margin-left:auto}}
+/* hero */
+.hero{padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.fig{position:relative;min-height:400px;margin-top:clamp(20px,3vw,40px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:700 15px Figtree,sans-serif;fill:var(--navy);paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}
+.fig text.sm{font-weight:500;font-size:13.5px;fill:var(--mute)}
+.legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--rule)}
+.legend a{display:flex;gap:12px;align-items:flex-start;padding:18px 16px 22px 0;text-decoration:none}
+.legend a+a{padding-left:16px;border-left:1px solid var(--rule)}
+.legend b{display:block;font-size:16px}
+.legend span{color:var(--mute);font-size:14.5px}
+.chip{flex:none;width:30px;height:8px;border-radius:4px;margin-top:8px}
+@media(max-width:900px){.hero .top{grid-template-columns:1fr}.legend{grid-template-columns:repeat(2,minmax(0,1fr))}.legend a:nth-child(3){border-left:0;padding-left:0}.legend a:nth-child(n+3){border-top:1px solid var(--rule)}}
+@media(max-width:520px){.fig{min-height:460px}.legend{grid-template-columns:1fr}.legend a+a{border-left:0;padding-left:0;border-top:1px solid var(--rule)}}
+/* services */
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 56px;align-items:end;margin-bottom:40px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--navy)}
+.svc article{padding:26px 28px 30px 0;border-bottom:1px solid var(--rule)}
+.svc article:not(:nth-child(3n+1)){padding-left:28px;border-left:1px solid var(--rule)}
+.svc svg{display:block;margin-bottom:16px}
+.svc p{color:var(--mute);margin-top:10px}
+@media(max-width:900px){.head{grid-template-columns:1fr}.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.svc article:not(:nth-child(3n+1)){padding-left:0;border-left:0}.svc article:nth-child(even){padding-left:24px;border-left:1px solid var(--rule)}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}.svc article:nth-child(even){padding-left:0;border-left:0}}
+/* solutions */
+.sol{background:var(--soft)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--bg);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--rule)}
+.card .bar{height:14px}
+.card .in{padding:24px 26px 28px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card .prod{font-size:14.5px;color:var(--mute)}
+.card ul{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.card li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px}
+.card li::before{content:"";width:10px;height:10px;border-radius:50%;border:3px solid var(--c);margin-top:6px}
+.card .when{margin-top:auto;padding-top:14px;border-top:1px solid var(--rule);font-size:15px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}
+/* cases */
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.case{border:1px solid var(--rule);border-radius:14px;padding:24px 26px;display:flex;flex-direction:column;gap:12px}
+.case .tag{display:flex;gap:8px;flex-wrap:wrap}
+.case .tag span{font-size:13.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--soft)}
+.case dl{margin:0;display:grid;gap:10px}
+.case dt{font-weight:700;font-size:14.5px}
+.case dd{margin:0;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+@media(max-width:900px){.cases{grid-template-columns:1fr}}
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
+.steps li{position:relative;padding:56px 18px 0 0}
+.steps li::before{content:"";position:absolute;z-index:1;box-sizing:border-box;left:0;top:4px;width:32px;height:32px;border-radius:50%;background:var(--bg);border:6px solid var(--navy)}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:16px;right:-16px;top:15px;height:10px;background:var(--blue)}
+.steps b{display:block;font-size:18px;line-height:1.2}
+.steps .t{display:inline-block;margin:8px 0 8px;font-size:14px;font-weight:700;color:var(--blue);white-space:nowrap}
+.steps p{color:var(--mute);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:1fr;gap:26px}.steps li{padding:2px 0 0 56px}.steps li::before{top:0}.steps li:not(:last-child)::after{left:11px;right:auto;width:10px;height:auto;top:16px;bottom:-42px}}
+/* form + contacts */
+.req{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:stretch}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;align-content:start}
+.f{display:grid;gap:6px}
+.f.w{grid-column:1/-1}
+label{font-weight:700;font-size:14.5px}
+input,select,textarea{font:16px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:10px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.chk{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:14.5px;color:var(--mute)}
+.chk input{width:22px;min-height:22px;height:22px;flex:none;margin:1px 0 0;accent-color:var(--navy)}
+.err{color:var(--navy);font-weight:700;font-size:14px;min-height:0}
+.ok{grid-column:1/-1;border:2px solid var(--navy);background:var(--soft);border-radius:12px;padding:16px 18px;display:none}
+.ok.on{display:block}
+.ok b{display:block;margin-bottom:4px}
+.contact{background:var(--panel);color:#f2f3f5;border-radius:16px;padding:30px;display:flex;flex-direction:column;gap:22px}
+.contact h3{font-size:24px;color:#fff}
+.contact dl{margin:0;display:grid;gap:16px}
+.contact dt{font-size:14px;color:#a9b7ca}
+.contact dd{margin:2px 0 0;font-size:19px;font-weight:700;white-space:nowrap}
+.contact dd.wrap{white-space:normal;font-weight:500;font-size:16.5px}
+.contact .lines{display:flex;gap:6px;margin-top:auto}
+.contact .lines i{height:8px;flex:1;border-radius:4px}
+@media(max-width:900px){.req{grid-template-columns:1fr}}
+@media(max-width:600px){form{grid-template-columns:1fr}}
+.tel{font-weight:700;text-decoration:none;color:var(--navy);white-space:nowrap}
+@media(max-width:1440px){nav .tel{display:none}}
+/* trust: numbers + reasons */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--navy);margin-bottom:48px}
+.stats div{padding:22px 20px 24px 0}
+.stats div+div{padding-left:20px;border-left:1px solid var(--rule)}
+.stats b{display:block;font-size:clamp(36px,4vw,52px);font-weight:800;color:var(--navy);letter-spacing:-.03em;line-height:1}
+.stats span{display:block;margin-top:8px;color:var(--mute);font-size:15px}
+.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 36px}
+.why article{display:grid;grid-template-columns:40px minmax(0,1fr);gap:4px 14px}
+.why .n{grid-row:span 2;width:40px;height:40px;border-radius:50%;border:5px solid var(--navy);display:grid;place-items:center;font-weight:800;font-size:14px;color:var(--navy)}
+.why p{color:var(--mute);font-size:15.5px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0;padding-left:0}.stats div:nth-child(n+3){border-top:1px solid var(--rule)}.why{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.why{grid-template-columns:1fr}}
+/* industries */
+.ind{display:flex;flex-wrap:wrap;gap:10px}
+.ind span{padding:10px 16px;border-radius:999px;border:1.5px solid var(--rule);font-weight:700;font-size:15px;background:var(--bg)}
+/* vendors */
+.vend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.vend div{border:1px solid var(--rule);border-radius:12px;padding:16px 18px;background:var(--bg)}
+.vend b{display:block;font-size:18px;color:var(--navy)}
+.vend span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.vend{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* messengers */
+.msgr{display:flex;flex-wrap:wrap;gap:10px}
+.msgr a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #5a6f8f;color:#f2f3f5;text-decoration:none;font-weight:700;font-size:15px}
+.msgr a:hover{background:#1a3560}
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:20;width:56px;height:56px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;box-shadow:0 6px 20px rgba(15,39,71,.3)}
+.fab:hover{background:var(--teal2)}
+.lang{display:flex;gap:2px;padding:3px;border:1.5px solid var(--rule);border-radius:999px;flex:none}
+.lang button{font:700 13px/1 Figtree,sans-serif;letter-spacing:.04em;border:0;background:none;color:var(--ink);min-height:34px;min-width:38px;padding:0 8px;border-radius:999px;cursor:pointer}
+.lang button:hover{background:var(--soft)}
+.lang button[aria-pressed=true]{background:var(--navy);color:var(--bg)}
+.lang button:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+@media(max-width:1180px){nav .lang{margin-left:auto}nav .lang+.tel+.btn{margin-left:0}}
+@media(max-width:480px){nav .btn{display:none}}
+footer{border-top:1px solid var(--rule);font-size:14px;color:var(--mute)}
+footer .req2{display:grid;gap:4px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="IT-Sheshim, наверх">
+      <svg width="34" height="22" viewBox="0 0 34 22" aria-hidden="true"><rect x="0" y="7" width="34" height="8" rx="4" fill="var(--blue)"/><circle cx="11" cy="11" r="7" fill="var(--bg)" stroke="var(--navy)" stroke-width="4"/><circle cx="23" cy="11" r="7" fill="var(--bg)" stroke="var(--navy)" stroke-width="4"/></svg>
+      IT-Sheshim
+    </a>
+    <div class="links">
+      <a href="#about">О компании</a>
+      <a href="#services">Услуги</a>
+      <a href="#citrix">Citrix</a>
+      <a href="#cases">Кейсы</a>
+      <a href="#steps">Как работаем</a>
+      <a href="#vendors">Вендоры</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+    <div class="lang" role="group" aria-label="Язык"><button type="button" data-l="ru" lang="ru">RU</button><button type="button" data-l="kk" lang="kk">KZ</button><button type="button" data-l="en" lang="en">EN</button></div>
+    <a class="tel" href="tel:+77172000000">+7 7172 00-00-00</a>
+    <a class="btn" href="#request">Консультация</a>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <h1>IT-проекты под ключ: от сети и серверов до облаков, защиты и Citrix</h1>
+      <div>
+        <p class="lead">Проектируем, строим и сопровождаем IT-инфраструктуру компаний: сети, ЦОД, виртуализацию, облака, резервное копирование и информационную безопасность. Отдельное направление: внедрение и поддержка Citrix.</p>
+        <div class="acts">
+          <a class="btn" href="#request">Обсудить проект</a>
+          <a class="btn ghost" href="#services">Все услуги</a>
+        </div>
+      </div>
+    </div>
+    <div class="fig" role="img" aria-label="Схема: сотрудники из офиса, из дома и с мобильных устройств подключаются через защищённый шлюз к рабочим местам, бизнес-приложениям и инфраструктуре в ЦОД и облаке"><svg id="map"></svg></div>
+    <div class="legend">
+      <a href="#services"><i class="chip" style="background:var(--red)"></i><div><b>Сети и безопасность</b><span>Офисы, филиалы, удалённый доступ, защита данных</span></div></a>
+      <a href="#citrix"><i class="chip" style="background:var(--blue)"></i><div><b>Рабочие места и Citrix</b><span>VDI, опубликованные приложения, NetScaler</span></div></a>
+      <a href="#services"><i class="chip" style="background:var(--amber)"></i><div><b>ЦОД и облака</b><span>Серверы, СХД, виртуализация, миграция в облако</span></div></a>
+      <a href="#services"><i class="chip" style="background:var(--green)"></i><div><b>Сопровождение</b><span>Мониторинг, обновления и поддержка по SLA</span></div></a>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="about">
+  <div class="wrap">
+    <div class="head">
+      <h2>Один подрядчик на всю IT-инфраструктуру</h2>
+      <p class="lead">Не нужно отдельно искать сетевых инженеров, специалистов по серверам, безопасности и Citrix, а потом координировать их работу. Проект ведёт одна команда, и она же отвечает за результат после запуска.</p>
+    </div>
+    <div class="stats">
+      <div><b>12+</b><span>лет работы инженерной команды</span></div>
+      <div><b>150+</b><span>завершённых проектов</span></div>
+      <div><b>20+</b><span>сертифицированных инженеров</span></div>
+      <div><b>24/7</b><span>поддержка по SLA</span></div>
+    </div>
+    <div class="why" id="why"></div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>Берёмся за любые IT-проекты</h2>
+      <p class="lead">Можно заказать проект целиком или отдельный этап: аудит, проектирование, внедрение или только поддержку того, что уже работает.</p>
+    </div>
+    <div class="svc" id="svc"></div>
+    <h3 style="margin:48px 0 18px">Отрасли, с которыми работаем</h3>
+    <div class="ind" id="ind"></div>
+  </div>
+</section>
+
+<section class="band sol" id="citrix">
+  <div class="wrap">
+    <div class="head">
+      <h2>Отдельное направление: Citrix</h2>
+      <p class="lead">Внедряем и сопровождаем Citrix в трёх сценариях. Подбираем архитектуру под задачу и бюджет, а если Citrix вам не подходит, предлагаем альтернативу.</p>
+    </div>
+    <div class="cols" id="sol"></div>
+  </div>
+</section>
+
+<section class="band" id="vendors">
+  <div class="wrap">
+    <div class="head">
+      <h2>Вендоры и партнёрские статусы</h2>
+      <p class="lead">Работаем с оборудованием и ПО ведущих производителей. Подбираем решение под задачу, а не под одного поставщика, и закупаем на партнёрских условиях.</p>
+    </div>
+    <div class="vend" id="vend"></div>
+  </div>
+</section>
+
+<section class="band" id="cases">
+  <div class="wrap">
+    <div class="head">
+      <h2>Кейсы</h2>
+      <p class="lead">Коротко о задачах клиентов и о том, что изменилось после внедрения.</p>
+    </div>
+    <div class="cases" id="cs"></div>
+  </div>
+</section>
+
+<section class="band sol" id="steps">
+  <div class="wrap">
+    <div class="head">
+      <h2>Как проходит проект</h2>
+      <p class="lead">Сроки ориентировочные и зависят от числа пользователей, площадок и состояния текущей инфраструктуры.</p>
+    </div>
+    <ol class="steps" id="st"></ol>
+  </div>
+</section>
+
+<section class="band" id="request">
+  <div class="wrap">
+    <div class="head">
+      <h2>Расскажите о задаче</h2>
+      <p class="lead">Инженер свяжется с вами в течение рабочего дня, задаст уточняющие вопросы и предложит формат первой встречи.</p>
+    </div>
+    <div class="req">
+      <form id="form" novalidate>
+        <div class="f"><label for="name">Имя</label><input id="name" name="name" autocomplete="name" required></div>
+        <div class="f"><label for="company">Компания</label><input id="company" name="company" autocomplete="organization"></div>
+        <div class="f"><label for="phone">Телефон</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 900 000-00-00"></div>
+        <div class="f"><label for="email">Эл. почта</label><input id="email" name="email" type="email" autocomplete="email"></div>
+        <div class="f"><label for="topic">Что вас интересует</label>
+          <select id="topic" name="topic">
+            <option>Сети и инфраструктура</option><option>Серверы, ЦОД, виртуализация</option><option>Облака и миграция</option><option>Информационная безопасность</option><option>Резервное копирование</option><option>Citrix: VDI, удалённый доступ, NetScaler</option><option>Аудит и консалтинг</option><option>Поддержка и аутсорсинг</option><option>Пока не знаю, нужна консультация</option>
+          </select></div>
+        <div class="f"><label for="users">Число пользователей</label>
+          <select id="users" name="users"><option>До 50</option><option>50–200</option><option>200–1000</option><option>Больше 1000</option></select></div>
+        <div class="f w"><label for="msg">Комментарий</label><textarea id="msg" name="msg" placeholder="Например: открываем новый офис на 80 человек, нужны сеть, серверная и удалённый доступ"></textarea></div>
+        <label class="chk f w" for="agree"><input id="agree" type="checkbox"> Даю согласие на обработку персональных данных для ответа на заявку</label>
+        <p class="err f w" id="err" role="alert"></p>
+        <div class="f w"><button class="btn" type="submit">Отправить заявку</button></div>
+        <div class="ok" id="ok" role="status"></div>
+      </form>
+      <aside class="contact" id="contacts">
+        <h3>Контакты</h3>
+        <dl>
+          <div><dt>Телефон</dt><dd><a href="tel:+77172000000">+7 7172 00-00-00</a></dd></div>
+          <div><dt>Почта</dt><dd><a href="mailto:hello@it-sheshim.kz">hello@it-sheshim.kz</a></dd></div>
+          <div><dt>Офис</dt><dd class="wrap">Астана, пр. Примерный, 1, офис 100</dd></div>
+          <div><dt>Часы работы</dt><dd class="wrap">Пн–Пт, 9:00–18:00; поддержка по SLA круглосуточно</dd></div>
+        </dl>
+        <div class="msgr">
+          <a href="https://wa.me/77172000000" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+          <a href="tel:+77172000000">Позвонить</a>
+          <a href="https://2gis.kz/astana" target="_blank" rel="noopener">Открыть в 2ГИС</a>
+        </div>
+        <div class="lines"><i style="background:var(--red)"></i><i style="background:var(--blue)"></i><i style="background:var(--amber)"></i><i style="background:var(--green)"></i></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <div class="req2"><span>© 2026 ТОО «IT-Sheshim», БИН 000000000000</span><span>Астана, пр. Примерный, 1, офис 100 · <a href="tel:+77172000000">+7 7172 00-00-00</a></span><span><a href="#privacy">Политика конфиденциальности</a></span></div>
+    <span>Citrix и NetScaler являются товарными знаками соответствующих правообладателей и упоминаются только для обозначения продуктов.</span>
+  </div>
+</footer>
+<a class="fab" href="https://wa.me/77172000000" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.9 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.6 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.2Z"/></svg></a>
+
+<script>
+{
+const I18N={"О компании": ["Біз туралы", "About"], "Услуги": ["Қызметтер", "Services"], "Кейсы": ["Кейстер", "Case studies"], "Как работаем": ["Жұмыс тәртібі", "How we work"], "Вендоры": ["Вендорлар", "Vendors"], "Контакты": ["Байланыс", "Contacts"], "Консультация": ["Кеңес", "Consultation"], "IT-Sheshim, наверх": ["IT-Sheshim, жоғарыға", "IT-Sheshim, back to top"], "Язык": ["Тіл", "Language"], "Проектируем, строим и сопровождаем IT-инфраструктуру компаний: сети, ЦОД, виртуализацию, облака, резервное копирование и информационную безопасность. Отдельное направление: внедрение и поддержка Citrix.": ["Компаниялардың IT-инфрақұрылымын жобалаймыз, саламыз және сүйемелдейміз: желілер, ДӨО, виртуализация, бұлттар, резервтік көшірмелеу және ақпараттық қауіпсіздік. Жеке бағыт: Citrix енгізу және қолдау.", "We design, build and support corporate IT infrastructure: networks, data centers, virtualization, cloud, backup and information security. A dedicated practice: Citrix implementation and support."], "Обсудить проект": ["Жобаны талқылау", "Discuss a project"], "Все услуги": ["Барлық қызметтер", "All services"], "Сети и безопасность": ["Желілер және қауіпсіздік", "Networks and security"], "Офисы, филиалы, удалённый доступ, защита данных": ["Кеңселер, филиалдар, қашықтан қолжетімділік, деректерді қорғау", "Offices, branches, remote access, data protection"], "Рабочие места и Citrix": ["Жұмыс орындары және Citrix", "Workspaces and Citrix"], "VDI, опубликованные приложения, NetScaler": ["VDI, жарияланған қосымшалар, NetScaler", "VDI, published apps, NetScaler"], "ЦОД и облака": ["ДӨО және бұлттар", "Data centers and cloud"], "Серверы, СХД, виртуализация, миграция в облако": ["Серверлер, сақтау жүйелері, виртуализация, бұлтқа көшу", "Servers, storage, virtualization, cloud migration"], "Сопровождение": ["Сүйемелдеу", "Support"], "Мониторинг, обновления и поддержка по SLA": ["Мониторинг, жаңартулар және SLA бойынша қолдау", "Monitoring, updates and SLA-based support"], "Один подрядчик на всю IT-инфраструктуру": ["Бүкіл IT-инфрақұрылымға бір мердігер", "One contractor for your entire IT infrastructure"], "завершённых проектов": ["аяқталған жоба", "completed projects"], "сертифицированных инженеров": ["сертификатталған инженер", "certified engineers"], "поддержка по SLA": ["SLA бойынша қолдау", "SLA-based support"], "Один договор на всё": ["Бәріне бір шарт", "One contract for everything"], "Инженеры, а не менеджеры": ["Менеджерлер емес, инженерлер", "Engineers, not account managers"], "Сравниваем несколько вариантов и объясняем, за что вы платите.": ["Бірнеше нұсқаны салыстырып, неге төлейтініңізді түсіндіреміз.", "We compare several options and explain what you are paying for."], "Работаем без простоя": ["Іркіліссіз жұмыс", "No downtime"], "Документация в комплекте": ["Құжаттама қоса беріледі", "Documentation included"], "Поддержка после запуска": ["Іске қосылғаннан кейінгі қолдау", "Support after launch"], "Берём систему на сопровождение по SLA с понятным временем реакции.": ["Жүйені нақты әрекет ету уақыты бар SLA бойынша сүйемелдеуге аламыз.", "We take the system into SLA support with clear response times."], "Берёмся за любые IT-проекты": ["Кез келген IT-жобаны қолға аламыз", "We take on any IT project"], "Можно заказать проект целиком или отдельный этап: аудит, проектирование, внедрение или только поддержку того, что уже работает.": ["Жобаны толығымен немесе жеке кезеңін тапсыруға болады: аудит, жобалау, енгізу немесе бар жүйені ғана қолдау.", "Order a full project or a single stage: audit, design, implementation, or just support for what already runs."], "Аудит и консалтинг": ["Аудит және консалтинг", "Audit and consulting"], "Сети и связь": ["Желілер және байланыс", "Networks and connectivity"], "Локальные сети, Wi-Fi, связь между филиалами, резервные каналы и удалённый доступ.": ["Жергілікті желілер, Wi-Fi, филиалдар арасындағы байланыс, резервтік арналар және қашықтан қолжетімділік.", "LAN, Wi-Fi, branch connectivity, backup links and remote access."], "Серверы, СХД и ЦОД": ["Серверлер, сақтау жүйелері және ДӨО", "Servers, storage and data centers"], "Виртуализация и облака": ["Виртуализация және бұлттар", "Virtualization and cloud"], "Платформы виртуализации, частные и публичные облака, миграция без простоя.": ["Виртуализация платформалары, жеке және жалпыға ортақ бұлттар, іркіліссіз көшу.", "Virtualization platforms, private and public clouds, zero-downtime migration."], "Информационная безопасность": ["Ақпараттық қауіпсіздік", "Information security"], "Межсетевые экраны, многофакторная аутентификация, защита почты и рабочих мест.": ["Желіаралық экрандар, көпфакторлы аутентификация, пошта мен жұмыс орындарын қорғау.", "Firewalls, multi-factor authentication, email and endpoint protection."], "Citrix и VDI": ["Citrix және VDI", "Citrix and VDI"], "Виртуальные рабочие столы, опубликованные приложения, NetScaler. Подробнее ниже.": ["Виртуалды жұмыс үстелдері, жарияланған қосымшалар, NetScaler. Толығырақ төменде.", "Virtual desktops, published apps, NetScaler. More below."], "Резервное копирование": ["Резервтік көшірмелеу", "Backup"], "Поддержка и аутсорсинг": ["Қолдау және аутсорсинг", "Support and outsourcing"], "Внедрение бизнес-систем": ["Бизнес-жүйелерді енгізу", "Business systems"], "Финансы и банки": ["Қаржы және банктер", "Finance and banking"], "Медицина": ["Медицина", "Healthcare"], "Розничные сети": ["Бөлшек сауда желілері", "Retail"], "Производство": ["Өндіріс", "Manufacturing"], "Логистика": ["Логистика", "Logistics"], "Государственный сектор": ["Мемлекеттік сектор", "Public sector"], "Образование": ["Білім беру", "Education"], "Нефтегаз и энергетика": ["Мұнай-газ және энергетика", "Oil, gas and energy"], "Гостиницы и HoReCa": ["Қонақүйлер және HoReCa", "Hotels and HoReCa"], "Отдельное направление: Citrix": ["Жеке бағыт: Citrix", "Dedicated practice: Citrix"], "VDI: виртуальные рабочие столы": ["VDI: виртуалды жұмыс үстелдері", "VDI: virtual desktops"], "Профили, политики и обновления управляются централизованно": ["Профильдер, саясаттар және жаңартулар орталықтан басқарылады", "Profiles, policies and updates are managed centrally"], "Графические станции с GPU для САПР и дизайна": ["АЖЖ мен дизайнға арналған GPU бар графикалық станциялар", "GPU workstations for CAD and design"], "Удалённый доступ": ["Қашықтан қолжетімділік", "Remote access"], "Шлюз для защищённого подключения к Citrix извне": ["Citrix‑ке сырттан қорғалған қосылуға арналған шлюз", "Gateway for secure external access to Citrix"], "Балансировка нагрузки между серверами и площадками": ["Серверлер мен алаңдар арасында жүктемені теңгеру", "Load balancing across servers and sites"], "Межсетевой экран веб-приложений и защита от DDoS-атак": ["Веб-қосымшаларға арналған желіаралық экран және DDoS-шабуылдардан қорғау", "Web application firewall and DDoS protection"], "Ускорение и оптимизация трафика приложений": ["Қосымшалар трафигін жеделдету және оңтайландыру", "Application traffic acceleration and optimization"], "Вендоры и партнёрские статусы": ["Вендорлар және серіктестік мәртебелер", "Vendors and partner status"], "VDI, удалённый доступ": ["VDI, қашықтан қолжетімділік", "VDI, remote access"], "шлюзы и балансировка": ["шлюздер және теңгеру", "gateways and load balancing"], "серверы, облако, почта": ["серверлер, бұлт, пошта", "servers, cloud, email"], "виртуализация": ["виртуализация", "virtualization"], "сети и коммутация": ["желілер және коммутация", "networking and switching"], "межсетевые экраны": ["желіаралық экрандар", "firewalls"], "Dell и HPE": ["Dell және HPE", "Dell and HPE"], "серверы и СХД": ["серверлер және сақтау жүйелері", "servers and storage"], "резервное копирование": ["резервтік көшірмелеу", "backup"], "Сеть медицинских клиник": ["Медициналық клиникалар желісі", "Medical clinic chain"], "Розничная сеть": ["Бөлшек сауда желісі", "Retail chain"], "Финансовая компания": ["Қаржы компаниясы", "Financial company"], "Сети": ["Желілер", "Networking"], "Задача": ["Міндет", "Challenge"], "Решение": ["Шешім", "Solution"], "Что изменилось": ["Не өзгерді", "Result"], "Перестроили сеть филиалов с резервными каналами, развернули систему резервного копирования и вынесли копии на вторую площадку.": ["Филиалдар желісін резервтік арналармен қайта құрдық, резервтік көшірмелеу жүйесін орнатып, көшірмелерді екінші алаңға шығардық.", "We rebuilt the branch network with backup links, deployed a backup system and moved copies to a second site."], "Как проходит проект": ["Жоба қалай өтеді", "How a project runs"], "1 день": ["1 күн", "1 day"], "Обследование": ["Зерттеу", "Assessment"], "1–2 недели": ["1–2 апта", "1–2 weeks"], "Проект и смета": ["Жоба және смета", "Design and estimate"], "Пилот": ["Пилот", "Pilot"], "2–4 недели": ["2–4 апта", "2–4 weeks"], "Внедрение": ["Енгізу", "Rollout"], "от 1 месяца": ["1 айдан бастап", "1 month+"], "постоянно": ["тұрақты", "ongoing"], "Расскажите о задаче": ["Міндетіңіз туралы айтыңыз", "Tell us about your project"], "Инженер свяжется с вами в течение рабочего дня, задаст уточняющие вопросы и предложит формат первой встречи.": ["Инженер жұмыс күні ішінде сізбен байланысып, нақтылау сұрақтарын қояды және алғашқы кездесудің форматын ұсынады.", "An engineer will contact you within one business day, ask a few clarifying questions and suggest a format for the first meeting."], "Имя": ["Аты", "Name"], "Компания": ["Компания", "Company"], "Телефон": ["Телефон", "Phone"], "Эл. почта": ["Эл. пошта", "Email"], "Число пользователей": ["Пайдаланушылар саны", "Number of users"], "Комментарий": ["Түсініктеме", "Comments"], "Сети и инфраструктура": ["Желілер және инфрақұрылым", "Networks and infrastructure"], "Серверы, ЦОД, виртуализация": ["Серверлер, ДӨО, виртуализация", "Servers, data centers, virtualization"], "Облака и миграция": ["Бұлттар және көшу", "Cloud and migration"], "Citrix: VDI, удалённый доступ, NetScaler": ["Citrix: VDI, қашықтан қолжетімділік, NetScaler", "Citrix: VDI, remote access, NetScaler"], "Пока не знаю, нужна консультация": ["Әзірге білмеймін, кеңес керек", "Not sure yet, I need advice"], "До 50": ["50-ге дейін", "Up to 50"], "Больше 1000": ["1000-нан көп", "Over 1000"], "Например: открываем новый офис на 80 человек, нужны сеть, серверная и удалённый доступ": ["Мысалы: 80 адамға жаңа кеңсе ашамыз, желі, серверлік және қашықтан қолжетімділік керек", "For example: we're opening a new office for 80 people and need a network, a server room and remote access"], "Отправить заявку": ["Өтінім жіберу", "Send request"], "Почта": ["Пошта", "Email"], "Офис": ["Кеңсе", "Office"], "Часы работы": ["Жұмыс уақыты", "Hours"], "Астана, пр. Примерный, 1, офис 100": ["Астана, Примерный даңғылы, 1, 100-кеңсе", "Office 100, 1 Primerny Ave, Astana"], "Астана, пр. Примерный, 1, офис 100 ·": ["Астана, Примерный даңғылы, 1, 100-кеңсе ·", "Office 100, 1 Primerny Ave, Astana ·"], "Позвонить": ["Қоңырау шалу", "Call"], "Открыть в 2ГИС": ["2ГИС-те ашу", "Open in 2GIS"], "© 2026 ТОО «IT-Sheshim», БИН 000000000000": ["© 2026 «IT-Sheshim» ЖШС, БСН 000000000000", "© 2026 IT-Sheshim LLP, BIN 000000000000"], "Политика конфиденциальности": ["Құпиялылық саясаты", "Privacy policy"], "Написать в WhatsApp": ["WhatsApp-қа жазу", "Message us on WhatsApp"], "Дом": ["Үй", "Home"], "Мобильные": ["Мобильді", "Mobile"], "Офис и филиалы": ["Кеңсе және филиалдар", "Office and branches"], "Смартфоны и планшеты": ["Смартфондар мен планшеттер", "Phones and tablets"], "Рабочие места": ["Жұмыс орындары", "Workspaces"], "Приложения": ["Қосымшалар", "Apps"], "ЦОД": ["ДӨО", "Data center"], "Рабочие места и VDI": ["Жұмыс орындары және VDI", "Workspaces and VDI"], "Бизнес-приложения": ["Бизнес-қосымшалар", "Business apps"], "ЦОД и облако": ["ДӨО және бұлт", "Data center and cloud"], "в том числе на Citrix": ["соның ішінде Citrix‑те", "including on Citrix"], "1С, ERP, САПР, почта": ["1С, ERP, АЖЖ, пошта", "1C, ERP, CAD, email"], "серверы, СХД, резервные копии": ["серверлер, сақтау жүйелері, резервтік көшірмелер", "servers, storage, backups"], "Защищённый шлюз": ["Қорғалған шлюз", "Secure gateway"], "сеть, проверка входа, шифрование": ["желі, кіруді тексеру, шифрлау", "network, sign-in checks, encryption"], "Укажите {x}.": ["Толтырыңыз: {x}.", "Please provide {x}."], "телефон или почту": ["телефон немесе пошта", "a phone number or email"], "Спасибо, {n}! Заявка отправлена.": ["Рақмет, {n}! Өтінім жіберілді.", "Thank you, {n}! Your request has been sent."], "Мы свяжемся с вами в течение рабочего дня.": ["Жұмыс күні ішінде сізбен байланысамыз.", "We will get back to you within one business day."], "IT-Sheshim: IT-проекты под ключ и Citrix": ["IT-Sheshim: IT-жобалар толық циклмен және Citrix", "IT-Sheshim: turnkey IT projects and Citrix"], "IT-проекты под ключ: от сети и серверов до облаков, защиты и Citrix": ["IT-жобаларды толық іске асырамыз: желі, серверлер, бұлт, қорғаныс және Citrix", "Turnkey IT projects: from networks and servers to cloud, security and Citrix"], "Схема: сотрудники из офиса, из дома и с мобильных устройств подключаются через защищённый шлюз к рабочим местам, бизнес-приложениям и инфраструктуре в ЦОД и облаке": ["Сызба: қызметкерлер кеңседен, үйден және мобильді құрылғылардан қорғалған шлюз арқылы жұмыс орындарына, бизнес-қосымшаларға, ДӨО мен бұлттағы инфрақұрылымға қосылады", "Diagram: employees in the office, at home and on mobile devices connect through a secure gateway to workspaces, business applications and infrastructure in the data center and cloud"], "Не нужно отдельно искать сетевых инженеров, специалистов по серверам, безопасности и Citrix, а потом координировать их работу. Проект ведёт одна команда, и она же отвечает за результат после запуска.": ["Желі, сервер, қауіпсіздік және Citrix мамандарын бөлек іздеп, кейін олардың жұмысын үйлестірудің қажеті жоқ. Жобаны бір команда жүргізеді және іске қосылғаннан кейінгі нәтижеге де сол команда жауап береді.", "No need to find separate network, server, security and Citrix specialists and then coordinate their work. One team runs the project and remains accountable for the result after launch."], "лет работы инженерной команды": ["жылдық инженерлік тәжірибе", "years of engineering experience"], "Сеть, серверы, безопасность, Citrix и поддержка в одних руках: за результат отвечает один подрядчик.": ["Желі, серверлер, қауіпсіздік, Citrix және қолдау бір қолда: нәтижеге бір мердігер жауап береді.", "Network, servers, security, Citrix and support in one place, with one contractor accountable for the result."], "На первой встрече с вами говорит инженер, который затем ведёт ваш проект.": ["Алғашқы кездесуде сізбен кейін жобаңызды жүргізетін инженер сөйлеседі.", "At the first meeting you talk to the engineer who will then run your project."], "Без привязки к вендору": ["Вендорға тәуелді емеспіз", "Vendor-neutral"], "Переключения проводим в нерабочее время и всегда готовим план отката.": ["Ауыстыруларды жұмыстан тыс уақытта жүргіземіз және әрқашан кері қайтару жоспарын дайындаймыз.", "We carry out cutovers outside business hours and always prepare a rollback plan."], "Передаём вам схемы, пароли и регламенты, поэтому вы не зависите от подрядчика.": ["Сызбаларды, құпиясөздерді және регламенттерді сізге береміз, сондықтан сіз мердігерге тәуелді болмайсыз.", "We hand over diagrams, passwords and procedures, so you never depend on your contractor."], "Обследуем инфраструктуру, находим риски и узкие места, предлагаем план развития с бюджетом.": ["Инфрақұрылымды тексеріп, тәуекелдер мен әлсіз тұстарды табамыз және бюджеті көрсетілген даму жоспарын ұсынамыз.", "We assess your infrastructure, identify risks and bottlenecks, and propose a budgeted development plan."], "Подбор и монтаж оборудования, оснащение серверных комнат, размещение в коммерческом ЦОД.": ["Жабдықты таңдау және орнату, серверлік бөлмелерді жабдықтау, коммерциялық ДӨО-да орналастыру.", "Hardware selection and installation, server room fit-out, colocation in commercial data centers."], "Регламенты копирования и восстановления, резервная площадка, план аварийного восстановления.": ["Көшірмелеу және қалпына келтіру регламенттері, резервтік алаң, апаттан кейін қалпына келтіру жоспары.", "Backup and recovery procedures, a secondary site and a disaster recovery plan."], "Мониторинг, обновления и решение инцидентов по SLA. Можем полностью взять на себя функции IT-отдела.": ["SLA бойынша мониторинг, жаңартулар және инциденттерді шешу. IT-бөлімнің барлық функцияларын толық өзімізге ала аламыз.", "Monitoring, updates and incident resolution under SLA. We can take over your entire IT department."], "Почта, инструменты совместной работы, 1С и ERP: развёртывание, интеграция и обучение сотрудников.": ["Пошта, бірлескен жұмыс құралдары, 1С және ERP: орнату, интеграция және қызметкерлерді оқыту.", "Email, collaboration tools, 1C and ERP: deployment, integration and staff training."], "Отрасли, с которыми работаем": ["Жұмыс істейтін салаларымыз", "Industries we serve"], "Внедряем и сопровождаем Citrix в трёх сценариях. Подбираем архитектуру под задачу и бюджет, а если Citrix вам не подходит, предлагаем альтернативу.": ["Citrix‑ті үш сценарий бойынша енгіземіз және сүйемелдейміз. Архитектураны міндет пен бюджетке қарай таңдаймыз, ал Citrix сізге сәйкес келмесе, балама ұсынамыз.", "We implement and support Citrix in three scenarios. We fit the architecture to your goals and budget, and if Citrix isn't right for you, we propose an alternative."], "Рабочий стол сотрудника работает в ЦОД, а на устройство передаётся только изображение": ["Қызметкердің жұмыс үстелі ДӨО-да жұмыс істейді, ал құрылғыға тек кескін беріледі", "The employee's desktop runs in the data center, and only the screen image is sent to the device"], "Новое рабочее место разворачивается из шаблона за несколько минут": ["Жаңа жұмыс орны үлгіден бірнеше минутта орнатылады", "A new workspace is deployed from a template in minutes"], "Подходит, если у вас много однотипных рабочих мест, строгие требования к защите данных или высокая текучесть кадров.": ["Бірдей жұмыс орындары көп болса, деректерді қорғауға қатаң талаптар қойылса немесе қызметкерлер жиі ауысса, сәйкес келеді.", "A good fit if you have many similar workstations, strict data protection requirements or high staff turnover."], "Единая точка входа во все приложения через браузер или приложение-клиент": ["Браузер немесе клиенттік қосымша арқылы барлық қосымшаларға бірыңғай кіру нүктесі", "A single entry point to all apps through a browser or client app"], "Работа с личных ноутбуков без доступа к корпоративной сети": ["Корпоративтік желіге кірмей-ақ жеке ноутбуктардан жұмыс істеу", "Work from personal laptops without access to the corporate network"], "Многофакторная аутентификация и проверка устройства": ["Көпфакторлы аутентификация және құрылғыны тексеру", "Multi-factor authentication and device checks"], "Запрет копирования, печати и скачивания с помощью политик": ["Саясаттар арқылы көшіруге, басып шығаруға және жүктеп алуға тыйым салу", "Copy, print and download blocking through policies"], "Подходит удалённым сотрудникам, подрядчикам и филиалам: они получают доступ к нужным приложениям без VPN-подключения ко всей сети.": ["Қашықтағы қызметкерлерге, мердігерлерге және филиалдарға сәйкес келеді: олар бүкіл желіге VPN арқылы қосылмай-ақ қажетті қосымшаларға қол жеткізеді.", "A good fit for remote staff, contractors and branches: they reach the apps they need without a VPN connection to the whole network."], "Подходит, если нужны отказоустойчивость, публикация веб-сервисов в интернет или замена устаревших балансировщиков.": ["Ақауға төзімділік, веб-сервистерді интернетке жариялау немесе ескірген теңгергіштерді ауыстыру қажет болса, сәйкес келеді.", "A good fit if you need high availability, publishing web services to the internet, or replacing legacy load balancers."], "Работаем с оборудованием и ПО ведущих производителей. Подбираем решение под задачу, а не под одного поставщика, и закупаем на партнёрских условиях.": ["Жетекші өндірушілердің жабдығымен және бағдарламалық қамтамасыз етуімен жұмыс істейміз. Шешімді бір жеткізушіге емес, міндетке қарай таңдаймыз және серіктестік шарттарда сатып аламыз.", "We work with hardware and software from leading manufacturers. We choose the solution for the task, not for a single supplier, and purchase on partner terms."], "Коротко о задачах клиентов и о том, что изменилось после внедрения.": ["Клиенттердің міндеттері және енгізуден кейін не өзгергені туралы қысқаша.", "A brief look at our clients' challenges and what changed after implementation."], "Врачи в филиалах работали с медицинской системой через медленный VPN, а данные пациентов хранились на локальных компьютерах.": ["Филиалдардағы дәрігерлер медициналық жүйемен баяу VPN арқылы жұмыс істеді, ал пациенттердің деректері жергілікті компьютерлерде сақталды.", "Doctors at branches used the medical system over a slow VPN, and patient data was stored on local computers."], "Перенесли рабочие места на виртуальные рабочие столы в центральном ЦОД и настроили вход с двухфакторной аутентификацией.": ["Жұмыс орындарын орталық ДӨО-дағы виртуалды жұмыс үстелдеріне көшіріп, екі факторлы аутентификация арқылы кіруді баптадық.", "We moved workstations to virtual desktops in the central data center and set up sign-in with two-factor authentication."], "Данные больше не покидают ЦОД, а новый филиал подключается без выезда инженера.": ["Деректер енді ДӨО-дан шықпайды, ал жаңа филиал инженер бармай-ақ қосылады.", "Data no longer leaves the data center, and a new branch connects without an engineer on site."], "Магазины в нескольких городах подключались к центральному офису по разнородным каналам связи, а резервных копий учётной системы не было.": ["Бірнеше қаладағы дүкендер орталық кеңсеге әртүрлі байланыс арналары арқылы қосылды, ал есеп жүйесінің резервтік көшірмелері болмады.", "Stores in several cities connected to head office over mixed links, and the accounting system had no backups."], "Магазины работают даже при обрыве основного канала, а учётную систему можно восстановить по регламенту.": ["Негізгі арна үзілсе де, дүкендер жұмысын жалғастырады, ал есеп жүйесін регламент бойынша қалпына келтіруге болады.", "Stores keep working even if the main link fails, and the accounting system can be restored by procedure."], "Клиентский портал и внутренние сервисы работали за устаревшим балансировщиком нагрузки без резервирования.": ["Клиенттік портал мен ішкі сервистер резервтелмеген ескірген жүктеме теңгергіші арқылы жұмыс істеді.", "The client portal and internal services ran behind a legacy load balancer with no redundancy."], "Установили отказоустойчивую пару NetScaler, настроили защиту веб-приложений и единый шлюз для сотрудников.": ["Ақауға төзімді NetScaler жұбын орнатып, веб-қосымшаларды қорғауды және қызметкерлерге арналған бірыңғай шлюзді баптадық.", "We installed a high-availability NetScaler pair and set up web application protection and a single gateway for staff."], "Портал продолжает работать при отказе одной из площадок, а атаки на веб-сервисы отсекаются ещё до серверов.": ["Алаңдардың бірі істен шықса да, портал жұмысын жалғастырады, ал веб-сервистерге шабуылдар серверлерге жетпей тұрып тоқтатылады.", "The portal keeps running if one site fails, and attacks on web services are blocked before they reach the servers."], "Сроки ориентировочные и зависят от числа пользователей, площадок и состояния текущей инфраструктуры.": ["Мерзімдер шамамен берілген. Олар пайдаланушылар мен алаңдар санына, сондай-ақ қазіргі инфрақұрылымның жай-күйіне байланысты.", "Timelines are approximate and depend on the number of users and sites and the state of your current infrastructure."], "Заявка и созвон": ["Өтінім және қоңырау", "Request and intro call"], "Обсуждаем задачу, сроки, число пользователей и площадок.": ["Міндетті, мерзімдерді, пайдаланушылар мен алаңдар санын талқылаймыз.", "We discuss the task, timing, and the number of users and sites."], "Изучаем инфраструктуру, приложения и требования к безопасности.": ["Инфрақұрылымды, қосымшаларды және қауіпсіздік талаптарын зерттейміз.", "We review infrastructure, applications and security requirements."], "Готовим архитектуру, спецификацию оборудования и лицензий, план работ.": ["Архитектураны, жабдық пен лицензиялар спецификациясын және жұмыс жоспарын дайындаймыз.", "We prepare the architecture, hardware and license specifications, and a work plan."], "Запускаем решение для группы пользователей и проверяем его под реальной нагрузкой.": ["Шешімді пайдаланушылар тобы үшін іске қосып, нақты жүктемемен тексереміз.", "We launch the solution for a group of users and test it under real load."], "Переводим пользователей поэтапно, не останавливая работу компании.": ["Пайдаланушыларды компания жұмысын тоқтатпай, кезең-кезеңімен көшіреміз.", "We move users in phases without stopping your business."], "Ведём мониторинг, обновляем системы и поддерживаем их по SLA.": ["Мониторинг жүргіземіз, жүйелерді жаңартамыз және SLA бойынша қолдаймыз.", "We monitor, update and support your systems under SLA."], "Что вас интересует": ["Сізді не қызықтырады", "What are you interested in?"], "Даю согласие на обработку персональных данных для ответа на заявку": ["Өтінімге жауап алу үшін дербес деректерімді өңдеуге келісім беремін", "I consent to the processing of my personal data so that you can respond to my request"], "Пн–Пт, 9:00–18:00; поддержка по SLA круглосуточно": ["Дс–Жм, 9:00–18:00; SLA бойынша қолдау тәулік бойы", "Mon–Fri, 9:00–18:00; SLA support 24/7"], "Citrix и NetScaler являются товарными знаками соответствующих правообладателей и упоминаются только для обозначения продуктов.": ["Citrix және NetScaler тиісті құқық иелерінің тауар белгілері болып табылады және тек өнімдерді белгілеу үшін аталады.", "Citrix and NetScaler are trademarks of their respective owners and are mentioned only to identify products."], "имя": ["аты", "your name"], "корректный адрес почты": ["дұрыс пошта мекенжайы", "a valid email address"], "Отметьте согласие на обработку персональных данных.": ["Дербес деректерді өңдеуге келісім белгісін қойыңыз.", "Please confirm your consent to the processing of personal data."]};
+let lang='ru';
+const t=(x,o)=>{let r=lang==='ru'?x:((I18N[x]||[])[lang==='kk'?0:1]??x);if(o)for(const k in o)r=r.replace('{'+k+'}',o[k]);return r};
+const orig=new WeakMap();
+const tr=root=>{
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentNode.closest('script,style')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+  for(let n;n=w.nextNode();){
+    if(!orig.has(n)){const k=n.nodeValue.trim();if(!I18N[k])continue;orig.set(n,{k,pre:n.nodeValue.slice(0,n.nodeValue.indexOf(k)),post:n.nodeValue.slice(n.nodeValue.indexOf(k)+k.length)})}
+    const o=orig.get(n);n.nodeValue=o.pre+t(o.k)+o.post;
+  }
+  root.querySelectorAll('[aria-label],[placeholder]').forEach(el=>['aria-label','placeholder'].forEach(a=>{
+    if(!el.hasAttribute(a))return;const key='i18n'+a;if(!el.dataset[key.replace('-','')]){const v=el.getAttribute(a);if(!I18N[v])return;el.dataset[key.replace('-','')]=v}
+    el.setAttribute(a,t(el.dataset[key.replace('-','')]));
+  }));
+};
+const svcs=[
+  ['red','Аудит и консалтинг','Обследуем инфраструктуру, находим риски и узкие места, предлагаем план развития с бюджетом.'],
+  ['blue','Сети и связь','Локальные сети, Wi-Fi, связь между филиалами, резервные каналы и удалённый доступ.'],
+  ['amber','Серверы, СХД и ЦОД','Подбор и монтаж оборудования, оснащение серверных комнат, размещение в коммерческом ЦОД.'],
+  ['green','Виртуализация и облака','Платформы виртуализации, частные и публичные облака, миграция без простоя.'],
+  ['red','Информационная безопасность','Межсетевые экраны, многофакторная аутентификация, защита почты и рабочих мест.'],
+  ['blue','Citrix и VDI','Виртуальные рабочие столы, опубликованные приложения, NetScaler. Подробнее ниже.'],
+  ['amber','Резервное копирование','Регламенты копирования и восстановления, резервная площадка, план аварийного восстановления.'],
+  ['green','Поддержка и аутсорсинг','Мониторинг, обновления и решение инцидентов по SLA. Можем полностью взять на себя функции IT-отдела.'],
+  ['red','Внедрение бизнес-систем','Почта, инструменты совместной работы, 1С и ERP: развёртывание, интеграция и обучение сотрудников.']
+];
+const icon=c=>`<svg width="64" height="20" viewBox="0 0 64 20" aria-hidden="true"><rect x="0" y="6" width="64" height="8" rx="4" fill="var(--${c})"/><circle cx="32" cy="10" r="7" fill="var(--bg)" stroke="var(--navy)" stroke-width="4"/></svg>`;
+document.getElementById('svc').innerHTML=svcs.map(([c,h,p])=>`<article>${icon(c)}<h3>${h}</h3><p>${p}</p></article>`).join('');
+
+const sol=[
+  ['blue','VDI: виртуальные рабочие столы','Citrix Virtual Apps and Desktops, Citrix DaaS',
+   ['Рабочий стол сотрудника работает в ЦОД, а на устройство передаётся только изображение','Новое рабочее место разворачивается из шаблона за несколько минут','Профили, политики и обновления управляются централизованно','Графические станции с GPU для САПР и дизайна'],
+   'Подходит, если у вас много однотипных рабочих мест, строгие требования к защите данных или высокая текучесть кадров.'],
+  ['red','Удалённый доступ','Citrix Workspace, Secure Private Access',
+   ['Единая точка входа во все приложения через браузер или приложение-клиент','Работа с личных ноутбуков без доступа к корпоративной сети','Многофакторная аутентификация и проверка устройства','Запрет копирования, печати и скачивания с помощью политик'],
+   'Подходит удалённым сотрудникам, подрядчикам и филиалам: они получают доступ к нужным приложениям без VPN-подключения ко всей сети.'],
+  ['red','NetScaler','NetScaler ADC, NetScaler Gateway',
+   ['Шлюз для защищённого подключения к Citrix извне','Балансировка нагрузки между серверами и площадками','Межсетевой экран веб-приложений и защита от DDoS-атак','Ускорение и оптимизация трафика приложений'],
+   'Подходит, если нужны отказоустойчивость, публикация веб-сервисов в интернет или замена устаревших балансировщиков.']
+];
+document.getElementById('sol').innerHTML=sol.map(([c,h,p,l,w])=>`<article class="card" style="--c:var(--${c})"><div class="bar" style="background:var(--${c})"></div><div class="in"><h3>${h}</h3><p class="prod">${p}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul><p class="when">${w}</p></div></article>`).join('');
+
+const cases=[
+  ['Сеть медицинских клиник','VDI','Удалённый доступ',
+   'Врачи в филиалах работали с медицинской системой через медленный VPN, а данные пациентов хранились на локальных компьютерах.',
+   'Перенесли рабочие места на виртуальные рабочие столы в центральном ЦОД и настроили вход с двухфакторной аутентификацией.',
+   'Данные больше не покидают ЦОД, а новый филиал подключается без выезда инженера.'],
+  ['Розничная сеть','Сети','Резервное копирование',
+   'Магазины в нескольких городах подключались к центральному офису по разнородным каналам связи, а резервных копий учётной системы не было.',
+   'Перестроили сеть филиалов с резервными каналами, развернули систему резервного копирования и вынесли копии на вторую площадку.',
+   'Магазины работают даже при обрыве основного канала, а учётную систему можно восстановить по регламенту.'],
+  ['Финансовая компания','NetScaler',null,
+   'Клиентский портал и внутренние сервисы работали за устаревшим балансировщиком нагрузки без резервирования.',
+   'Установили отказоустойчивую пару NetScaler, настроили защиту веб-приложений и единый шлюз для сотрудников.',
+   'Портал продолжает работать при отказе одной из площадок, а атаки на веб-сервисы отсекаются ещё до серверов.']
+];
+document.getElementById('cs').innerHTML=cases.map(([h,a,b,t,s,r])=>`<article class="case"><div class="tag"><span>${a}</span>${b?`<span>${b}</span>`:''}</div><h3>${h}</h3><dl><dt>Задача</dt><dd>${t}</dd><dt>Решение</dt><dd>${s}</dd><dt>Что изменилось</dt><dd>${r}</dd></dl></article>`).join('');
+
+const steps=[
+  ['Заявка и созвон','1 день','Обсуждаем задачу, сроки, число пользователей и площадок.'],
+  ['Обследование','1–2 недели','Изучаем инфраструктуру, приложения и требования к безопасности.'],
+  ['Проект и смета','1–2 недели','Готовим архитектуру, спецификацию оборудования и лицензий, план работ.'],
+  ['Пилот','2–4 недели','Запускаем решение для группы пользователей и проверяем его под реальной нагрузкой.'],
+  ['Внедрение','от 1 месяца','Переводим пользователей поэтапно, не останавливая работу компании.'],
+  ['Сопровождение','постоянно','Ведём мониторинг, обновляем системы и поддерживаем их по SLA.']
+];
+document.getElementById('st').innerHTML=steps.map(([h,t,p])=>`<li><b>${h}</b><span class="t">${t}</span><p>${p}</p></li>`).join('');
+
+const why=[
+  ['Один договор на всё','Сеть, серверы, безопасность, Citrix и поддержка в одних руках: за результат отвечает один подрядчик.'],
+  ['Инженеры, а не менеджеры','На первой встрече с вами говорит инженер, который затем ведёт ваш проект.'],
+  ['Без привязки к вендору','Сравниваем несколько вариантов и объясняем, за что вы платите.'],
+  ['Работаем без простоя','Переключения проводим в нерабочее время и всегда готовим план отката.'],
+  ['Документация в комплекте','Передаём вам схемы, пароли и регламенты, поэтому вы не зависите от подрядчика.'],
+  ['Поддержка после запуска','Берём систему на сопровождение по SLA с понятным временем реакции.']
+];
+document.getElementById('why').innerHTML=why.map(([h,p],i)=>`<article><span class="n">${i+1}</span><h3>${h}</h3><p>${p}</p></article>`).join('');
+document.getElementById('ind').innerHTML=['Финансы и банки','Медицина','Розничные сети','Производство','Логистика','Государственный сектор','Образование','Нефтегаз и энергетика','Гостиницы и HoReCa'].map(x=>`<span>${x}</span>`).join('');
+document.getElementById('vend').innerHTML=[
+  ['Citrix','VDI, удалённый доступ'],['NetScaler','шлюзы и балансировка'],['Microsoft','серверы, облако, почта'],['VMware','виртуализация'],
+  ['Cisco','сети и коммутация'],['Fortinet','межсетевые экраны'],['Dell и HPE','серверы и СХД'],['Veeam','резервное копирование']
+].map(([h,p])=>`<div><b>${h}</b><span>${p}</span></div>`).join('');
+
+/* metro map */
+const s=document.getElementById('map');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+  const narrow=W<520,lw=narrow?10:12;
+  let L=[],R=[],hub,pin=[],pout=[];
+  if(!narrow){
+    hub=[W/2,H/2];const ys=[H*.2,H*.5,H*.8],x0=W*.08,x1=W*.92;
+    ys.forEach((y,i)=>{const d=Math.abs(y-hub[1]);pin.push([[x0,y],[hub[0]-d-W*.06,y],[hub[0]-W*.06,hub[1]],hub]);pout.push([hub,[hub[0]+W*.06,hub[1]],[hub[0]+W*.06+d,y],[x1,y]])});
+  }else{
+    hub=[W/2,H/2];const xs=[W*.18,W*.5,W*.82],y0=H*.1,y1=H*.9;
+    xs.forEach(x=>{const d=Math.abs(x-hub[0]);pin.push([[x,y0],[x,hub[1]-d-H*.08],[hub[0],hub[1]-H*.08],hub]);pout.push([hub,[hub[0],hub[1]+H*.08],[x,hub[1]+H*.08+d],[x,y1]])});
+  }
+  const P=a=>'M'+a.map(p=>p.map(v=>v.toFixed(1)).join(' ')).join('L');
+  const inL=narrow?['Офис','Дом','Мобильные']:['Офис и филиалы','Дом','Смартфоны и планшеты'];
+  const outL=narrow?['Рабочие места','Приложения','ЦОД']:['Рабочие места и VDI','Бизнес-приложения','ЦОД и облако'];
+  const outS=narrow?['','','']:['в том числе на Citrix','1С, ERP, САПР, почта','серверы, СХД, резервные копии'];
+  const oc=['blue','amber','green'];
+  let g='';
+  pin.forEach(p=>g+=`<path d="${P(p)}" fill="none" stroke="var(--red)" stroke-width="${lw}" stroke-linejoin="round" stroke-linecap="round"/>`);
+  pout.forEach((p,i)=>g+=`<path d="${P(p)}" fill="none" stroke="var(--${oc[i]})" stroke-width="${lw}" stroke-linejoin="round" stroke-linecap="round"/>`);
+  const st=(x,y)=>`<circle cx="${x}" cy="${y}" r="${narrow?9:11}" fill="var(--bg)" stroke="var(--navy)" stroke-width="5"/>`;
+  pin.forEach((p,i)=>{const[x,y]=p[0];g+=st(x,y);g+=narrow?`<text x="${x}" y="${y-20}" text-anchor="middle">${inL[i]}</text>`:`<text x="${x-4}" y="${y-22}">${inL[i]}</text>`});
+  pout.forEach((p,i)=>{const[x,y]=p[3];g+=st(x,y);g+=narrow?`<text x="${x}" y="${y+32}" text-anchor="middle">${outL[i]}</text>`:`<text x="${x+4}" y="${y-38}" text-anchor="end">${outL[i]}</text><text class="sm" x="${x+4}" y="${y-20}" text-anchor="end">${outS[i]}</text>`});
+  const hr=narrow?20:26;
+  g+=`<rect x="${hub[0]-hr*1.6}" y="${hub[1]-hr}" width="${hr*3.2}" height="${hr*2}" rx="${hr}" fill="var(--bg)" stroke="var(--navy)" stroke-width="7"/>`;
+  g+=narrow?`<text x="${hub[0]+hr*1.6+12}" y="${hub[1]+5}">Защищённый шлюз</text>`:`<text x="${hub[0]}" y="${hub[1]+hr+30}" text-anchor="middle">Защищённый шлюз</text><text class="sm" x="${hub[0]}" y="${hub[1]+hr+50}" text-anchor="middle">сеть, проверка входа, шифрование</text>`;
+  if(!still){const route=P(pin[1].concat(pout[0].slice(1)));g+=`<circle r="${narrow?6:7}" fill="var(--navy)"><animateMotion dur="5s" repeatCount="indefinite" path="${route}"/></circle>`;}
+  s.innerHTML=g;tr(s);
+};
+const ro=new ResizeObserver(draw);ro.observe(s);
+
+/* form */
+const f=document.getElementById('form'),err=document.getElementById('err'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const miss=[];
+  if(!v('name'))miss.push(t('имя'));
+  if(!v('phone')&&!v('email'))miss.push(t('телефон или почту'));
+  if(v('email')&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email')))miss.push(t('корректный адрес почты'));
+  const msgs=[];
+  if(miss.length)msgs.push(t('Укажите {x}.',{x:miss.join(', ')}));
+  if(!document.getElementById('agree').checked)msgs.push(t('Отметьте согласие на обработку персональных данных.'));
+  if(msgs.length){err.textContent=msgs.join(' ');ok.classList.remove('on');return}
+  err.textContent='';
+  ok.textContent='';
+  const b=document.createElement('b');b.textContent=t('Спасибо, {n}! Заявка отправлена.',{n:v('name')});
+  const p=document.createElement('p');p.textContent=t('Мы свяжемся с вами в течение рабочего дня.');
+  ok.append(b,p);ok.classList.add('on');
+});
+/* language switch */
+const btns=document.querySelectorAll('.lang button');
+const setLang=l=>{
+  lang=['ru','kk','en'].includes(l)?l:'ru';
+  document.documentElement.lang=lang;
+  document.title=t('IT-Sheshim: IT-проекты под ключ и Citrix');
+  tr(document.body);
+  btns.forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
+  err.textContent='';ok.classList.remove('on');
+  try{localStorage.setItem('lang',lang)}catch(e){}
+};
+btns.forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
+let saved=new URLSearchParams(location.search).get('lang');
+if(!saved){try{saved=localStorage.getItem('lang')}catch(e){}}
+setLang(saved||'ru');
+}
+</script>
+</body>
+</html>
